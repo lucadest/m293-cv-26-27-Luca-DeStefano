@@ -1,0 +1,30 @@
+<link rel="stylesheet" href="css/normalize.css">
+<link rel="stylesheet" href="css/main.css">
+
+                                                                                         *,
+                                                                                         *::before,
+                                                                                         *::after {
+                                                                                             box-sizing: border-box;
+                                                                                         }
+
+body {
+    font-family: "Gill Sans", sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.5;
+    color: darkslategray;
+    background-color: whitesmoke;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: steelblue;
+}
+
+a:hover {
+    color: midnightblue;
+}
