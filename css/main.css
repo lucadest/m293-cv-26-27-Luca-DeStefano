@@ -19,3 +19,11 @@ a {
 a:hover {
     color: midnightblue;
 }
+
+.Mon-contact {
+    font-size: 1.4rem;
+}
+
+.présentation {
+    font-style: italic;
+}
