@@ -25,16 +25,16 @@
 
 h1 {
     font-display: swap;
-    font-family: 'Akatab';
+    font-family: 'Akatab', sans-serif;
     font-style: normal;
     font-weight: 900;
 }
 
 h2 {
     font-display: swap;
-    font-family: 'Akatab';
+    font-family: 'Akatab', sans-serif;
     font-style: normal;
-    font-weight: 700;
+    font-weight: 550;
 }
 
 
