@@ -50,10 +50,12 @@ h1, h2, h3 {
 }
 
 h1 {
+    font-size: 3rem;
     font-weight: 900;
 }
 
 h2 {
+    font-size: 2rem;
     font-weight: 550;
 }
 
@@ -84,9 +86,14 @@ a:hover {
 }
 
 li, ul, p {
+    font-size: 1.2rem;
     color: #ffffff;
 }
 
 .présentation {
     font-style: italic;
+}
+
+.Moi-en-plus-grand {
+    font-size: 0.7rem;
 }
