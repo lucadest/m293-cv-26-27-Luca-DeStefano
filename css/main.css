@@ -24,7 +24,7 @@
 }
 
 :root {
-    --couleur-text: #ffffff;
+    --couleur-text: #7eaed5;
     --espacement: 16px;
 }
 
@@ -42,24 +42,20 @@ img {
     background-color: #ffffff;
 }
 
-h1, h2, h3, p, a, ul, ol, li {
+h1, h2, h3 {
     color: var(--couleur-text);
+    font-family: 'Akatab', sans-serif;
+    font-style: normal;
+    font-display: swap;
 }
 
 h1 {
-    font-display: swap;
-    font-family: 'Akatab', sans-serif;
-    font-style: normal;
     font-weight: 900;
 }
 
 h2 {
-    font-display: swap;
-    font-family: 'Akatab', sans-serif;
-    font-style: normal;
     font-weight: 550;
 }
-
 
 body {
     font-family: "Gill Sans", sans-serif;
@@ -85,6 +81,10 @@ a:hover {
 
 .Mon-contact {
     font-size: 1.4rem;
+}
+
+li, ul, p {
+    color: #ffffff;
 }
 
 .présentation {
